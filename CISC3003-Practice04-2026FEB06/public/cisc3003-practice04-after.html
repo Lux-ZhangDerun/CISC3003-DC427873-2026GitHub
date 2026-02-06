@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>CISC3003: Practice 04</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/cisc3003-practice04.css">
+    <style>
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1em;
+            margin: 1em 0;
+        }
+        .form-full {
+            grid-column: 1 / -1;
+        }
+        .license-bar {
+            background-color: #7986CB;
+            padding: 0.5em;
+            margin: 1em 0;
+            color: white;
+        }
+        .btn-bar {
+            background-color: #7986CB;
+            padding: 0.75em;
+            margin-top: 1em;
+        }
+        button[type="submit"], button[type="reset"] {
+            background-color: #E91E63;
+            color: white;
+            border: none;
+            padding: 0.5em 1.5em;
+            font-size: 1rem;
+            margin-right: 0.5em;
+            cursor: pointer;
+        }
+        input[type="text"], textarea, select {
+            width: 100%;
+            padding: 0.5em;
+            margin: 0.25em 0;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+        textarea {
+            height: 80px;
+        }
+        label {
+            font-weight: bold;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Share Your Travels</h1>
+    <p>let us know where you've been</p>
+</header>
+<main>
+    <section>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>PHOTO DETAILS</legend>
+                <div class="form-full">
+                    <label for="title">Title</label>
+                    <input type="text" id="title" name="title" placeholder="Give your photo a descriptive name">
+                </div>
+                <div class="form-full">
+                    <label for="description">Description</label>
+                    <textarea id="description" name="description" placeholder="Adding a rich description will help with search results"></textarea>
+                </div>
+                <div class="form-grid">
+                    <div>
+                        <label for="continent">Continent</label>
+                        <select id="continent" name="continent">
+                            <option value="">Choose continent</option>
+                        </select>
+                        <label for="country">Country</label>
+                        <select id="country" name="country">
+                            <option value="">Choose country</option>
+                        </select>
+                        <label for="city">City</label>
+                        <input type="text" id="city" name="city">
+                    </div>
+                    <div>
+                        <p><strong>Copyright?</strong></p>
+                        <input type="radio" id="copyright-all" name="copyright" value="all">
+                        <label for="copyright-all">All rights reserved</label><br>
+                        <input type="radio" id="copyright-cc" name="copyright" value="cc" checked>
+                        <label for="copyright-cc">Creative Commons</label>
+                        <p><strong>Creative Commons Types</strong></p>
+                        <input type="checkbox" id="cc-attr" name="cc-types" value="attr">
+                        <label for="cc-attr">Attribution</label><br>
+                        <input type="checkbox" id="cc-nc" name="cc-types" value="nc">
+                        <label for="cc-nc">Noncommercial</label><br>
+                        <input type="checkbox" id="cc-nd" name="cc-types" value="nd">
+                        <label for="cc-nd">No Derivative Works</label>
+                    </div>
+                </div>
+                <div class="license-bar">
+                    <input type="checkbox" id="license" name="license">
+                    <label for="license">I accept the software license</label>
+                </div>
+                <div class="form-grid">
+                    <div>
+                        <label for="rating">Rate this photo:</label>
+                        <input type="text" id="rating" name="rating" size="3">
+                        <p><strong>Color Collection:</strong></p>
+                        <input type="color" id="color" name="color" value="#000000">
+                    </div>
+                    <div>
+                        <label for="date">Date Taken:</label>
+                        <input type="text" id="date" name="date" placeholder="dd/mm/yyyy">
+                        <label for="time">Time Taken:</label>
+                        <input type="text" id="time" name="time" placeholder="--:-- --">
+                    </div>
+                </div>
+                <div class="btn-bar">
+                    <button type="submit">Submit</button>
+                    <button type="reset">Clear Form</button>
+                </div>
+            </fieldset>
+        </form>
+    </section>
+</main>
+</body>
+</html>
